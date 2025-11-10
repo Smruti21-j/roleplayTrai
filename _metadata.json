@@ -1,0 +1,31 @@
+{
+  "hash": "7ffc092b",
+  "configHash": "f9cd4e1a",
+  "lockfileHash": "97a4270f",
+  "browserHash": "511ae10b",
+  "optimized": {
+    "react": {
+      "src": "../../../../../../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "c6d668bf",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../../../../../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "4c3ec461",
+      "needsInterop": true
+    },
+    "framer-motion": {
+      "src": "../../../../../../../node_modules/framer-motion/dist/es/index.mjs",
+      "file": "framer-motion.js",
+      "fileHash": "572714cb",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-CI6W22PX": {
+      "file": "chunk-CI6W22PX.js"
+    }
+  }
+}
